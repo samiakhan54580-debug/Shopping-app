@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GlowCart</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <header class="header">
+<h1 class="logo">LuxeCart 💎💅 <span></span></h1>
+  <div class="header-right">
+    <input type="text" id="search" placeholder="Search...">
+
+    <button onclick="goCart()">🛒 <span id="cartCount">0</span></button>
+    <button onclick="goFav()">❤️ <span id="favCount">0</span></button>
+    <button onclick="toggleDark()">🌙</button>
+  </div>
+</header>
+
+<!-- HOME PAGE -->
+<div id="homePage">
+
+<section class="categories">
+  <button onclick="filterProducts('all')">All</button>
+  <button onclick="filterProducts('lipstick')">Lipstick</button>
+  <button onclick="filterProducts('foundation')">Foundation</button>
+</section>
+
+<section id="productList" class="products"></section>
+
+</div>
+
+<!-- CART PAGE -->
+<div id="cartPage" class="page">
+  <h2>Your Cart 🛒</h2>
+  <ul id="cartItems"></ul>
+  <button onclick="goHome()">⬅ Back</button>
+  <h3>Total: <span id="totalPrice">₹0</span></h3>
+</div>
+
+<!-- FAV PAGE -->
+<div id="favPage" class="page">
+  <h2>Your Favourites ❤️</h2>
+  <ul id="favItems"></ul>
+  <button onclick="goHome()">⬅ Back</button>
+</div>
+
+
+<!-- MODAL -->
+<div id="productModal" class="modal">
+  <div class="modal-content">
+    <span onclick="closeModal()" class="close">&times;</span>
+    <img id="modalImg">
+    <h2 id="modalName"></h2>
+    <p id="modalPrice"></p>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div id="toast" class="toast">
+  <div class="toast-content">
+    <span id="toastIcon"></span>
+    <span id="toastMsg"></span>
+  </div>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
+</body>
